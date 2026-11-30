@@ -6,7 +6,7 @@ The [monday.com integration](https://noca.ai/integrations/monday/) connects Noca
 
 The board has three fictional items: Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Each has a status. Changing a status downloads an updated board record. It does not sign in to a live monday.com account.
 
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
+Open the live page at https://app.noca.ai/s/oHF07o6.
 
 ## Flow
 
@@ -18,9 +18,9 @@ flowchart LR
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and publish the page.
-3. Change one item status and download the record.
+1. Open the live demo: https://app.noca.ai/s/oHF07o6
+2. Change one item status and download the record.
+3. To rebuild it, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=monday-demo).
 
 ## The exact prompt
@@ -31,13 +31,13 @@ Create a public page that shows a sample monday.com board named Vendor intake. P
 
 ## How it works
 
-The prompt asks for the board shape, not a live connection. Noca builds the page from the fictional items. This repository stores the prompt and the product links. It does not call the monday.com API. A real monday.com connection can replace the sample items after the page works. When you publish the view URL, that link becomes the live demo.
+The prompt asks for the board shape, not a live connection. Noca builds the page from the fictional items. This repository stores the prompt and the product links. It does not call the monday.com API. A real monday.com connection can replace the sample items after the page works. The published view link above is the live demo.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the board page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+Open the live page linked in this repo. It shows the fictional monday.com board and does not connect to a live account.
 
 ### Does this demo connect to a live monday.com account?
 

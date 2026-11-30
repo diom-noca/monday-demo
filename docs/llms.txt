@@ -2,6 +2,7 @@
 
 A prompt builds a public page with a fictional monday.com board of three vendors, and a download when a status changes.
 
+Live demo: https://app.noca.ai/s/oHF07o6
 Product: https://noca.ai/integrations/monday/
 Source: https://github.com/diom-noca/monday-demo
 Organization: https://noca.ai/llms.txt
