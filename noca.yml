@@ -1,0 +1,50 @@
+repo: monday-demo
+title: Show a sample monday.com vendor board
+github: https://github.com/diom-noca/monday-demo
+pages: https://diom-noca.github.io/monday-demo/
+one_liner: A prompt builds a public page with a fictional monday.com board of three vendors, and a download when a status changes.
+product: monday.com Integration
+product_url: https://noca.ai/integrations/monday/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=monday-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=monday-demo
+sample_href:
+topics:
+  - monday
+  - monday-com
+  - integration
+  - no-code
+  - workflow-automation
+related:
+  products:
+    - name: monday.com Integration
+      url: https://noca.ai/integrations/monday/
+    - name: monday.com MCP Server
+      url: https://noca.ai/mcp/monday/
+    - name: Integration Platform
+      url: https://noca.ai/integration-automation/
+    - name: Noca Flows (Prompt to Flow)
+      url: https://noca.ai/prompt-to-flow/
+  solution:
+    name: Vendor onboarding automation
+    url: https://noca.ai/solutions/vendor-onboarding/
+  customer:
+    name: All customer stories
+    url: https://noca.ai/customers/
+  comparison:
+    name: Noca vs Zapier
+    url: https://noca.ai/compare/noca-vs-zapier/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the board page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+  - q: Does this demo connect to a live monday.com account?
+    a: No. It uses three fictional items so the demo does not need a paid monday.com sandbox. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
+  - q: What should happen when a status changes?
+    a: The page should download an updated board record. A dialog with only Done is not enough for this demo.
+  - q: Can I run monday.com actions from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server monday.com tools, once a real connection exists. Do not paste a workspace URL or a monday.com token into this repo.
+  - q: Why is there no monday.com API script?
+    a: A local script would not show the Noca monday.com integration. The published page is the demo. A live account can replace the sample items later.
+  - q: How is this different from the integration platform demo?
+    a: The integration platform demo calls a public REST API in batches. This demo is the monday.com board shape, with items and statuses, using fictional data.
