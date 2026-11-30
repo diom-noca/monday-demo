@@ -1,4 +1,4 @@
-# Show a sample monday.com vendor board
+# monday.com: update a board item and download the record
 
 A prompt builds a public page with a fictional monday.com board of three vendors, and a download when a status changes.
 

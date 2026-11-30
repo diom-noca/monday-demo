@@ -1,4 +1,4 @@
-# Show a sample monday.com vendor board
+# monday.com: update a board item and download the record
 
 The [monday.com integration](https://noca.ai/integrations/monday/) connects Noca to monday.com boards, items, and updates. This demo is a public page with a fictional Vendor intake board. The same connection can be used from Claude or ChatGPT through the [monday.com MCP server](https://noca.ai/mcp/monday/).
 
